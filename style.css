@@ -1466,3 +1466,117 @@ footer {
     height: 250px;
   }
 }
+/* Simple centered card override */
+.teaching-card.centered-card {
+  display: block !important;
+  grid-template-columns: none !important;
+  max-width: 800px;
+  margin: 2rem auto !important;
+  padding: 3rem;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  border: 1px solid var(--color-accent-light);
+}
+
+.teaching-card.centered-card .card-image {
+  display: none !important;
+}
+
+.teaching-card.centered-card .card-header {
+  flex-direction: column;
+  text-align: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 2px solid var(--color-accent-light);
+}
+
+.teaching-card.centered-card .card-icon {
+  margin: 0 auto 1rem !important;
+}
+
+.teaching-card.centered-card .card-content {
+  padding: 0 !important;
+}
+
+.teaching-card.centered-card .role-content {
+  text-align: center;
+}
+
+.teaching-card.centered-card .role-content h4 {
+  margin-top: 2rem;
+}
+
+.teaching-card.centered-card .role-content p {
+  max-width: 600px;
+  margin: 0 auto 1.5rem;
+}
+
+/* Simple visual balance fix */
+.teaching-card:nth-child(2) {
+  position: relative;
+  padding: 3rem !important;
+  background: var(--color-white);
+  border-radius: var(--border-radius);
+  box-shadow: 0 10px 30px rgba(0, 128, 128, 0.1);
+  border: 1px solid rgba(0, 128, 128, 0.1);
+}
+
+/* Add decorative top and bottom to match visual weight */
+.teaching-card:nth-child(2)::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 6px;
+  background: var(--gradient-teal);
+  border-radius: var(--border-radius) var(--border-radius) 0 0;
+}
+
+.teaching-card:nth-child(2)::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100px;
+  height: 4px;
+  background: var(--color-primary-teal);
+  opacity: 0.5;
+  border-radius: 2px;
+}
+
+/* Add more spacing within the card */
+.teaching-card:nth-child(2) .card-header {
+  margin-bottom: 2.5rem;
+  padding-top: 1rem;
+}
+
+.teaching-card:nth-child(2) .role-item {
+  margin-bottom: 2.5rem;
+  padding: 1.5rem;
+  background: var(--color-accent-light);
+  border-radius: 8px;
+}
+
+.teaching-card:nth-child(2) .role-item:last-child {
+  margin-bottom: 1rem;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .teaching-card:nth-child(2) {
+    padding: 2.5rem !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .teaching-card:nth-child(2) {
+    padding: 2rem !important;
+  }
+  
+  .teaching-card:nth-child(2) .role-item {
+    padding: 1.25rem;
+    margin-bottom: 2rem;
+  }
+}
